@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>☀️ Weather Dashboard</h1>
+            <p>Check live weather anywhere in the world</p>
+        </header>
+
+        <main>
+            <form id="weatherForm" class="search-box">
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Enter city name..."
+                    aria-label="Enter city name"
+                    required
+                >
+                <button type="submit" id="searchBtn">Search</button>
+            </form>
+
+            <p id="message" role="status" aria-live="polite">
+                Search for a city to see its weather.
+            </p>
+
+            <section id="weatherContent" class="hidden">
+
+                <div class="current-weather">
+                    <h2 id="cityName"></h2>
+                    <p id="currentDate"></p>
+
+                    <div class="weather-icon" id="weatherIcon">☀️</div>
+
+                    <h2 id="temperature"></h2>
+                    <h3 id="condition"></h3>
+
+                    <div class="weather-details">
+                        <div class="detail">
+                            <span>💧</span>
+                            <p>Humidity</p>
+                            <strong id="humidity"></strong>
+                        </div>
+
+                        <div class="detail">
+                            <span>💨</span>
+                            <p>Wind Speed</p>
+                            <strong id="wind"></strong>
+                        </div>
+
+                        <div class="detail">
+                            <span>🌡️</span>
+                            <p>Feels Like</p>
+                            <strong id="feelsLike"></strong>
+                        </div>
+                    </div>
+                </div>
+
+                <h2 class="forecast-heading">5-Day Forecast</h2>
+
+                <div id="forecast" class="forecast-grid"></div>
+
+            </section>
+        </main>
+
+        <footer>
+            <p>Weather Dashboard | Powered by Open-Meteo API</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
